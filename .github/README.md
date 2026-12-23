@@ -13,7 +13,7 @@ Pakho 的个人博客站点，基于 VuePress 构建与定制。
 ![Theme](https://img.shields.io/badge/Theme-reco%201.6.17-42b983?style=flat-square)
 ![Vue](https://img.shields.io/badge/Vue-2.x-35495e?style=flat-square&logo=vue.js&logoColor=4fc08d)
 
-![AINCRAD 首页封面](assets/home-hero.webp)
+<img src="assets/home-hero.webp" width="720" alt="AINCRAD 首页封面">
 
 </div>
 
@@ -30,15 +30,21 @@ Pakho 的个人博客站点，基于 VuePress 构建与定制。
 
 ### 列表页
 
-![列表页](assets/list-page.webp)
+<div align="center">
+  <img src="assets/list-page.webp" width="640" alt="列表页">
+</div>
 
 ### 首页推荐区
 
-![首页推荐区](assets/home-featured.webp)
+<div align="center">
+  <img src="assets/home-featured.webp" width="640" alt="首页推荐区">
+</div>
 
 ### 阅读页
 
-![阅读页](assets/reading-page.webp)
+<div align="center">
+  <img src="assets/reading-page.webp" width="640" alt="阅读页">
+</div>
 
 ## 🛠️ 技术栈
 
