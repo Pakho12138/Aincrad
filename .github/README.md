@@ -9,6 +9,8 @@
 
 Pakho 的个人博客站点，基于 VuePress 构建与定制。
 
+**[🌐 在线访问：aincrad.pages.dev](https://aincrad.pages.dev/)**
+
 ![VuePress](https://img.shields.io/badge/VuePress-1.9.7-3eaf7c?style=flat-square&logo=vue.js&logoColor=white)
 ![Theme](https://img.shields.io/badge/Theme-reco%201.6.17-42b983?style=flat-square)
 ![Vue](https://img.shields.io/badge/Vue-2.x-35495e?style=flat-square&logo=vue.js&logoColor=4fc08d)
@@ -54,7 +56,7 @@ Pakho 的个人博客站点，基于 VuePress 构建与定制。
 | 主题 | vuepress-theme-reco 1.6.17（在 `.vuepress/theme` 内有定制） |
 | 插件 | 背景音乐、看板娘、樱花、鼠标特效、阅读进度、回到顶部、图片懒加载、复制版权等 |
 | 媒体 | Swiper 轮播、xgplayer（HLS 视频背景） |
-| 部署 | GitHub Pages（`gh-pages` 分支） |
+| 部署 | Cloudflare Pages（推送到 `master` 自动构建部署） |
 
 ## 🚀 本地运行
 
@@ -69,7 +71,7 @@ npm run dev
 npm run build
 ```
 
-部署使用仓库根目录的 `deploy.sh`：构建后将 `dist/` 推送到 `gh-pages` 分支。
+线上站点由 Cloudflare Pages 托管，推送到 `master` 分支后自动构建部署：[aincrad.pages.dev](https://aincrad.pages.dev/)
 
 ## 📂 项目结构
 
